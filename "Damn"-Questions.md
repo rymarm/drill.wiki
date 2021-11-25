@@ -2,7 +2,7 @@
 
 Yes, Drill can create a table, but only as a result of another query — **CTAS** (_create table as_).
 
-Tables can be created only **in file system** (local, distributed, S3 — не відомо, але навряд), **in some [workspace](https://drill.apache.org/docs/workspaces/)**, for example:  
+Tables can be created only **in file system** (local, distributed. S3 — is not known, but probably it doesn't), **in some [workspace](https://drill.apache.org/docs/workspaces/)**, for example:  
 
 ```CREATE TABLE dfs.tmp.`amazing` AS [query]```  
 
